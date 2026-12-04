@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BallHub</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+      text-align: center;
+      margin: 0;
+    }
+
+    header {
+      background: #16a34a;
+      padding: 20px;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    .card {
+      margin: 30px auto;
+      padding: 25px;
+      max-width: 500px;
+      background: #222;
+      border-radius: 15px;
+    }
+
+    button {
+      background: #16a34a;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>⚽ BallHub</h1>
+    <p>Your football platform</p>
+  </header>
+
+  <div class="card">
+    <h2>Welcome to BallHub</h2>
+    <p>Football news, scores, players and more.</p>
+    <button>Explore Football</button>
+  </div>
+
+</body>
+</html>
