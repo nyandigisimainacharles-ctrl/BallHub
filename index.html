@@ -1,177 +1,280 @@
 <!DOCTYPE html><html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BallHub | Football Central</title>  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: Arial, sans-serif;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BallHub ⚽</title><style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,Helvetica,sans-serif;
+}
 
-    body {
-      background: #f4f6f8;
-      color: #111;
-    }
+body{
+  background:#f3f5f7;
+  color:#101820;
+}
 
-    header {
-      background: #071a2b;
-      color: white;
-      padding: 18px 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
+header{
+  background:#07111f;
+  color:white;
+  padding:16px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
 
-    .logo {
-      font-size: 28px;
-      font-weight: bold;
-    }
+.logo{
+  font-size:27px;
+  font-weight:800;
+}
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 15px;
-      font-size: 14px;
-    }
+.logo span{
+  color:#20e37b;
+}
 
-    .hero {
-      background: linear-gradient(135deg, #0b5cff, #071a2b);
-      color: white;
-      padding: 60px 20px;
-      text-align: center;
-    }
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  font-size:14px;
+}
 
-    .hero h1 {
-      font-size: 42px;
-      margin-bottom: 12px;
-    }
+.hero{
+  background:linear-gradient(135deg,#061426,#0b5cff);
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
 
-    .hero p {
-      font-size: 18px;
-      margin-bottom: 25px;
-    }
+.hero h1{
+  font-size:48px;
+  margin-bottom:15px;
+}
 
-    .button {
-      display: inline-block;
-      background: white;
-      color: #0b5cff;
-      padding: 12px 22px;
-      border-radius: 25px;
-      text-decoration: none;
-      font-weight: bold;
-    }
+.hero p{
+  font-size:18px;
+  max-width:650px;
+  margin:auto;
+  line-height:1.6;
+}
 
-    .container {
-      max-width: 1000px;
-      margin: auto;
-      padding: 30px 20px;
-    }
+.btn{
+  display:inline-block;
+  margin-top:28px;
+  background:#20e37b;
+  color:#061426;
+  padding:14px 28px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+}
 
-    .section-title {
-      margin-bottom: 20px;
-      font-size: 25px;
-    }
+.container{
+  width:90%;
+  max-width:1100px;
+  margin:40px auto;
+}
 
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-    }
+.title{
+  font-size:28px;
+  margin-bottom:20px;
+}
 
-    .card {
-      background: white;
-      padding: 22px;
-      border-radius: 15px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    }
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
 
-    .card h3 {
-      margin-bottom: 10px;
-    }
+.card{
+  background:white;
+  padding:25px;
+  border-radius:18px;
+  box-shadow:0 5px 20px rgba(0,0,0,.08);
+  transition:.2s;
+}
 
-    .card p {
-      color: #555;
-      line-height: 1.5;
-    }
+.card:hover{
+  transform:translateY(-5px);
+}
 
-    footer {
-      margin-top: 30px;
-      background: #071a2b;
-      color: white;
-      text-align: center;
-      padding: 25px;
-    }
-  </style></head><body>  <header>
-    <div class="logo">⚽ BallHub</div><nav>
-  <a href="#">Home</a>
-  <a href="#news">News</a>
-  <a href="#leagues">Leagues</a>
-</nav>
+.icon{
+  font-size:38px;
+  margin-bottom:15px;
+}
 
-  </header>  <section class="hero">
-    <h1>Welcome to BallHub ⚽</h1>
-    <p>Your home for football news, leagues, players and updates.</p>
-    <a class="button" href="#news">Explore Football</a>
-  </section>  <main class="container"><section id="news">
-  <h2 class="section-title">🔥 Latest Football</h2>
+.card h3{
+  margin-bottom:10px;
+  font-size:20px;
+}
 
-  <div class="cards">
+.card p{
+  color:#66717d;
+  line-height:1.5;
+}
 
-    <div class="card">
-      <h3>🏆 Premier League</h3>
-      <p>Follow the latest Premier League action, results and football stories.</p>
-    </div>
+.match{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  text-align:center;
+}
 
-    <div class="card">
-      <h3>⚽ Match Centre</h3>
-      <p>Keep up with matches, scores and important football updates.</p>
-    </div>
+.team{
+  font-weight:bold;
+}
 
-    <div class="card">
-      <h3>🌟 Players</h3>
-      <p>Discover football stars, rising talents and legendary players.</p>
-    </div>
+.vs{
+  font-size:13px;
+  color:#777;
+}
 
-    <div class="card">
-      <h3>🔥 Transfer News</h3>
-      <p>Stay updated with the latest transfer stories and rumours.</p>
-    </div>
+footer{
+  background:#07111f;
+  color:white;
+  text-align:center;
+  padding:35px 20px;
+  margin-top:60px;
+}
+
+footer p{
+  margin:7px;
+  color:#b9c2cc;
+}
+
+@media(max-width:600px){
+  nav a{
+    margin-left:8px;
+    font-size:12px;
+  }
+
+  .hero h1{
+    font-size:36px;
+  }
+}
+</style></head><body><header>
+  <div class="logo">⚽ Ball<span>Hub</span></div>  <nav>
+    <a href="#home">Home</a>
+    <a href="#matches">Matches</a>
+    <a href="#leagues">Leagues</a>
+    <a href="#news">News</a>
+  </nav>
+</header><section class="hero" id="home">
+  <h1>Welcome to BallHub ⚽</h1>
+  <p>
+    Your football world in one place.
+    Follow matches, leagues, players, transfers and the latest football stories.
+  </p><a href="#matches" class="btn">Explore BallHub</a>
+
+</section><div class="container" id="matches">  <h2 class="title">🔥 Featured Matches</h2>  <div class="grid"><div class="card match">
+  <div>
+    <div class="icon">🔴</div>
+    <div class="team">Man United</div>
+  </div>
+
+  <div class="vs">VS</div>
+
+  <div>
+    <div class="icon">🔵</div>
+    <div class="team">Chelsea</div>
+  </div>
+</div>
+
+<div class="card match">
+  <div>
+    <div class="icon">🔴</div>
+    <div class="team">Arsenal</div>
+  </div>
+
+  <div class="vs">VS</div>
+
+  <div>
+    <div class="icon">🔵</div>
+    <div class="team">Man City</div>
+  </div>
+</div>
 
   </div>
-</section>
+</div><div class="container">  <h2 class="title">🌍 Football World</h2>  <div class="grid"><div class="card">
+  <div class="icon">📰</div>
+  <h3>Football News</h3>
+  <p>
+    Get the latest football stories, breaking news and important updates.
+  </p>
+</div>
 
-<section id="leagues" style="margin-top:40px;">
-  <h2 class="section-title">🌍 Popular Leagues</h2>
+<div class="card">
+  <div class="icon">🔄</div>
+  <h3>Transfer Zone</h3>
+  <p>
+    Follow transfer stories, new signings and football rumours.
+  </p>
+</div>
 
-  <div class="cards">
+<div class="card">
+  <div class="icon">⭐</div>
+  <h3>Players</h3>
+  <p>
+    Explore football stars, young talents and legendary players.
+  </p>
+</div>
 
-    <div class="card">
-      <h3>🇬🇧 Premier League</h3>
-      <p>England's top football league.</p>
-    </div>
-
-    <div class="card">
-      <h3>🇪🇸 La Liga</h3>
-      <p>Spain's famous top division.</p>
-    </div>
-
-    <div class="card">
-      <h3>🇮🇹 Serie A</h3>
-      <p>Italy's top-flight football competition.</p>
-    </div>
-
-    <div class="card">
-      <h3>🇩🇪 Bundesliga</h3>
-      <p>Germany's premier football league.</p>
-    </div>
+<div class="card">
+  <div class="icon">🏆</div>
+  <h3>Competitions</h3>
+  <p>
+    Discover the biggest football competitions around the world.
+  </p>
+</div>
 
   </div>
-</section>
+</div><div class="container" id="leagues">  <h2 class="title">🏆 Popular Leagues</h2>  <div class="grid"><div class="card">
+  <div class="icon">🇬🇧</div>
+  <h3>Premier League</h3>
+  <p>England's top-flight football competition.</p>
+</div>
 
-  </main>  <footer>
-    <p>© 2026 BallHub ⚽</p>
-    <p>Football starts here.</p>
-  </footer></body>
+<div class="card">
+  <div class="icon">🇪🇸</div>
+  <h3>La Liga</h3>
+  <p>Spain's famous top division.</p>
+</div>
+
+<div class="card">
+  <div class="icon">🇮🇹</div>
+  <h3>Serie A</h3>
+  <p>Italy's top football league.</p>
+</div>
+
+<div class="card">
+  <div class="icon">🇩🇪</div>
+  <h3>Bundesliga</h3>
+  <p>Germany's premier football competition.</p>
+</div>
+
+  </div>
+</div><div class="container" id="news">  <h2 class="title">🚨 BallHub News</h2>  <div class="grid"><div class="card">
+  <h3>Welcome to BallHub</h3>
+  <p>
+    BallHub is your new home for football. More features are coming soon.
+  </p>
+</div>
+
+<div class="card">
+  <h3>More Coming Soon</h3>
+  <p>
+    Live scores, tables, player statistics and more can be added to BallHub.
+  </p>
+</div>
+
+  </div>
+</div><footer>
+  <div class="logo">⚽ Ball<span>Hub</span></div>
+  <p>Football starts here.</p>
+  <p>© 2026 BallHub. All rights reserved.</p>
+</footer></body>
   </html>
